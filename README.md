@@ -1,8 +1,8 @@
 # Senior and staff remote engineering jobs (updated every 6 hours)
 
-Remote software, data, platform, security and machine learning engineering roles at senior, staff and principal level, worldwide. Posted in the last 14 days, from company career sites and job boards. **209 roles** right now.
+Remote software, data, platform, security and machine learning engineering roles at senior, staff and principal level, worldwide. Posted in the last 14 days, from company career sites and job boards. **208 roles** right now.
 
-Last updated: 2026-12-30 23:36:59 UTC
+Last updated: 2026-12-31 06:13:17 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=senior-remote-engineering-jobs). Each link opens the job on Frontrunner Jobs, where you can read the full description, see which countries may apply, and apply. "Place" is where the employer hires; many remote roles are open only to people in those countries. Pay is shown as the employer states it, where it states one.
 
@@ -216,7 +216,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | in house | Lead Observability Engineer | senior | Bulgaria · Cyprus · Poland | - | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/in-house-lead-observability-engineer-22yg9?utm_source=github&utm_medium=api&utm_campaign=senior-remote-engineering-jobs) |
 | Elegant Enterprise Wide Solutions | Senior IAM Architect / IAM Migration Consultant | principal | Washington, United States | - | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/elegant-enterprise-wide-solutions-senior-iam-architect-iam-migration-consultant-22oaj?utm_source=github&utm_medium=api&utm_campaign=senior-remote-engineering-jobs) |
 | Binance | Senior Java Engineer | senior | Hong Kong · Malaysia · Singapore · Taiwan · Thailand | - | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/binance-senior-java-engineer-22etl?utm_source=github&utm_medium=api&utm_campaign=senior-remote-engineering-jobs) |
-| Gainwell Technologies | AWS Developer, Serverless Applications and Microservices | senior | Chennai, India · Bangalore, India | - | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/gainwell-technologies-aws-developer-serverless-applications-and-microservices-22fno?utm_source=github&utm_medium=api&utm_campaign=senior-remote-engineering-jobs) |
 
 ---
 
